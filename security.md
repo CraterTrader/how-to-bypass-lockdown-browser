@@ -23,7 +23,7 @@
 
 <!-- Bouton 1 -->
 <div align="center">
-  <a href="https://share.google/8veqacukpOBm1CBTH">
+  <a href="https://share.google/WXfvgSOxn5AwBZ23l">
     <img src="https://img.shields.io/badge/DOWNLOAD-00897B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00897B" alt="Download" />
   </a>
 </div>
@@ -204,7 +204,7 @@ Le chapitre 7 aborde les questions académiques et éthiques.
 
 <!-- Bouton 2 -->
 <div align="center">
-  <a href="https://share.google/8veqacukpOBm1CBTH">
+  <a href="https://share.google/WXfvgSOxn5AwBZ23l">
     <img src="https://img.shields.io/badge/DOWNLOAD-00897B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00897B" alt="Download" />
   </a>
 </div>
@@ -324,7 +324,7 @@ Un usage détourné peut entraîner des sanctions académiques.
 
 <!-- Bouton 3 -->
 <div align="center">
-  <a href="https://share.google/8veqacukpOBm1CBTH">
+  <a href="https://share.google/WXfvgSOxn5AwBZ23l">
     <img src="https://img.shields.io/badge/DOWNLOAD-00897B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00897B" alt="Download" />
   </a>
 </div>
